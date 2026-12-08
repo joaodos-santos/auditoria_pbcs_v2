@@ -1,0 +1,26 @@
+# Dados operacionais e banco SQLite (mantém apenas a árvore via .gitkeep)
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# Variáveis de ambiente e segredos
+.env
+.env.local
+.env.*.local
+
+# Backend Go
+backend/bin/
+backend/*.exe
+backend/tmp/
+*.out
+coverage.txt
+
+# Frontend Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Sistema e IDE
+.DS_Store
+*.swp
+*.log
